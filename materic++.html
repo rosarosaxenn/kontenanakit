@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi C++</title>
+    <link rel="icon" href="logo/techlogo.jpg">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="bg-blue-100 py-4">
+        <div class="flex justify-between container mx-auto">
+            <h1 class="text-xl font-bold text-orange-600">Teknologia</h1>
+
+            <ul class="flex space-x-5 justify-center ">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="roadmap.html">Roadmap Belajar</a></li>
+                <li><a href="materi.html">Materi</a></li>
+                <li><a href="tipsndinsight.html">Tips & Insight</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mt-5">
+        <h3 class="flex justify-between container mx-auto font-semibold"><a href="materi.html">> Kembali</a>
+        </h3>
+    </div>
+
+    <div class="my-5">
+        <img src="gambar/c++.jpg" class="container mx-auto w-200 h-80">
+    </div>
+
+    <div class="my-5">
+        <h1 class="text-xl font-bold text-center">Pengenalan Bahasa Pemrograman C++</h1>
+    </div>
+
+    <div class="my-5">
+        <h2 class="container mx-auto font-medium">Apa itu C++?</h2>
+        <p class="container mx-auto my-5 text-justify">
+            C++ adalah bahasa pemrograman yang dikembangkan dari bahasa C. Bahasa ini banyak digunakan karena cepat,
+            fleksibel, dan mendukung berbagai paradigma pemrograman seperti prosedural dan berorientasi objek (OOP).
+            C++ sering dipakai untuk membuat aplikasi desktop, game, sistem operasi, dan program berperforma tinggi.
+            <br>
+        </p>
+        <h2 class="container mx-auto font-medium">Struktur Dasar C++</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Setiap program C++ memiliki struktur dasar berikut:
+            <br>
+        <p class="container mx-auto ">
+            <code>
+                    #include<iostream><br>
+                    using namespace std;
+                        <br>
+                    int main() {<br>
+                        cout << "Hello, World!" << endl;<br>
+                        return 0;<br>
+                    }
+            </code>
+        </p>
+        <br>
+        <p class="container mx-auto">
+            Penjelasan singkat:<br>
+            #include <iostream> → library untuk input dan output<br>
+                using namespace std; → agar tidak perlu menulis std:: berulang kali<br>
+                int main() → fungsi utama program<br>
+                cout → digunakan untuk menampilkan output<br>
+                return 0; → menandakan program selesai dengan normal
+        </p>
+        </p>
+        <br>
+        <h2 class="container mx-auto font-medium">Tipe Data Dasar di C++</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Beberapa tipe data yang sering digunakan:
+            <br>
+            int → bilangan bulat
+            <br>
+            float → bilangan desimal
+            <br>
+            double → desimal dengan presisi lebih tinggi
+            <br>
+            char → satu karakter
+            <br>
+            string → teks (perlu #include <string>)
+                <br><br>
+                Contoh:<br>
+                <code>
+                    int umur = 18;<br>
+                    float tinggi = 165.5;<br>
+                    char grade = 'A';
+                </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Input dan Output Sederhana</h2>
+        <p class="container mx-auto my-5 text-justify">
+           C++ menggunakan cin untuk input dan cout untuk output.
+            <br><br>
+            Contoh program input dan output:<br>
+            <code>
+                    #include<iostream><br>
+                    using namespace std;
+                        <br>
+                    int main() {<br>
+                        cout << "Hello, World!" << endl;<br>
+                        return 0;<br>
+                    }
+            </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Percabangan (If-Else)</h2>
+        <p class="container mx-auto my-5 text-justify">
+           Percabangan digunakan untuk mengambil keputusan.
+            <br><br>
+            Contoh kode program percabangan adalah berikut:<br>
+            <code>
+                    #include <iostream><br>
+                    using namespace std;
+                        <br>
+                    int main() {<br>
+                        int nilai;<br>
+                        cout << "Masukkan nilai: ";<br>
+                        cin >> nilai;<br>
+
+                        if (nilai >= 75) {<br>
+                            cout << "Lulus";<br>
+                        } else {<br>
+                            cout << "Tidak Lulus";<br>
+                        }<br>
+                        return 0;<br>
+                    }
+
+            </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Perulangan (Looping)</h2>
+        <p class="container mx-auto my-5 text-justify">
+           Perulangan digunakan untuk menjalankan kode berulang kali.
+            <br><br>
+            Contoh kode program perulangan for adalah berikut:<br>
+            <code>
+                    #include <iostream><br>
+                    using namespace std;
+                        <br>
+                    int main() {<br>
+                        for (int i = 1; i <= 5; i++) {<br>
+                            cout << "Belajar C++" << endl;<br>
+                        }<br>
+                        return 0;<br>
+                    }
+
+            </code>
+        </p>
+    </div>
+
+    <div class="bg-gray-300">
+        <footer class="flex items-center justify-center">
+            <h1 class="px-3 py-3">&copy; 2026 Teknologia.com</h1>
+        </footer>
+    </div>
+</body>
+
+</html>

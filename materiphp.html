@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi PHP</title>
+    <link rel="icon" href="logo/techlogo.jpg">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="bg-blue-100 py-4">
+        <div class="flex justify-between container mx-auto">
+            <h1 class="text-xl font-bold text-orange-600">Teknologia</h1>
+
+            <ul class="flex space-x-5 justify-center ">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="roadmap.html">Roadmap Belajar</a></li>
+                <li><a href="materi.html">Materi</a></li>
+                <li><a href="tipsndinsight.html">Tips & Insight</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="mt-5">
+        <h3 class="flex justify-between container mx-auto font-semibold"><a href="materi.html">> Kembali</a>
+        </h3>
+    </div>
+
+    <div class="my-5">
+        <img src="gambar/php.jpg" class="container mx-auto w-200 h-80">
+    </div>
+
+    <div class="my-5">
+        <h1 class="text-xl font-bold text-center">Pengenalan Bahasa Pemrograman PHP</h1>
+    </div>
+
+    <div class="my-5">
+        <h2 class="container mx-auto font-medium">Apa itu PHP?</h2>
+        <p class="container mx-auto my-5 text-justify">
+            PHP (Hypertext Preprocessor) adalah bahasa pemrograman server-side yang banyak digunakan untuk membuat
+            website dinamis. PHP sangat populer karena mudah dipelajari dan terintegrasi langsung dengan HTML serta
+            database seperti MySQL.
+            <br>
+        </p>
+        <h2 class="container mx-auto font-medium">Struktur Dasar Program PHP</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Kode PHP ditulis di dalam tag ?php ... ?> <br>Contoh:
+            <code><br>
+                   ?php<br>
+                   echo "Hello World";<br>
+                   ? >
+            </code>
+            <br>
+            Keterangan:<br>
+
+            echo → menampilkan output<br>
+
+            Setiap baris perintah diakhiri dengan ;
+        </p>
+
+        <h2 class="container mx-auto font-medium">Variabel dan Tipe Data</h2>
+        <p class="container mx-auto my-5 text-justify">
+            PHP tidak perlu mendeklarasikan tipe data secara eksplisit.<br>Tipe data umum:
+            <br>
+            integer → bilangan bulat
+            <br>
+            float → bilangan desimal
+            <br>
+            boolean → True / False
+            <br>
+            string → teks
+            <br><br>
+            Contoh:<br>
+            <code>
+                    ?php<br>
+                    $nama = "Rosa";<br>
+                    $umur = 18;<br>
+                    $tinggi = 165.5;<br>
+                    $isMahasiswa = true;<br>
+                    ?>
+                </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Input dan Output Sederhana</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Contoh program input dan output:<br>
+            <code>
+                ?php<br>
+                if (isset($_POST['nama'])) {<br>
+                    echo "Halo, " . $_POST['nama'];<br>
+                }<br>
+            </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Percabangan (If-Else)</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Percabangan digunakan untuk mengambil keputusan.
+            <br><br>
+            Contoh kode program percabangan adalah berikut:<br>
+            <code>
+                    ?php<br>
+                    $nilai = 80;<br>
+
+                    if ($nilai >= 75) {<br>
+                        echo "Lulus";<br>
+                    } else {<br>
+                        echo "Tidak Lulus";<br>
+                    }<br>
+                    ?>
+            </code>
+        </p>
+        <h2 class="container mx-auto font-medium">Perulangan (Looping)</h2>
+        <p class="container mx-auto my-5 text-justify">
+            Perulangan digunakan untuk menjalankan kode berulang kali.
+            <br><br>
+            Contoh kode program perulangan for adalah berikut:<br>
+            <code>
+                   ?php<br>
+                for ($i = 1; $i <= 5; $i++) {<br>
+                        echo "Belajar PHP<br>";
+                    }<br>
+                ?>
+            </code>
+        </p>
+    </div>
+
+    <div class="bg-gray-300">
+        <footer class="flex items-center justify-center">
+            <h1 class="px-3 py-3">&copy; 2026 Teknologia.com</h1>
+        </footer>
+    </div>
+</body>
+
+</html>
